@@ -1,0 +1,14 @@
+C:\Users\486568624\Documents\cidigo corrido\bin\Debug\net8.0\cidigo corrido.exe
+C:\Users\486568624\Documents\cidigo corrido\bin\Debug\net8.0\cidigo corrido.deps.json
+C:\Users\486568624\Documents\cidigo corrido\bin\Debug\net8.0\cidigo corrido.runtimeconfig.json
+C:\Users\486568624\Documents\cidigo corrido\bin\Debug\net8.0\cidigo corrido.dll
+C:\Users\486568624\Documents\cidigo corrido\bin\Debug\net8.0\cidigo corrido.pdb
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.AssemblyInfoInputs.cache
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.AssemblyInfo.cs
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.csproj.CoreCompileInputs.cache
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.dll
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\refint\cidigo corrido.dll
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.pdb
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\cidigo corrido.genruntimeconfig.cache
+C:\Users\486568624\Documents\cidigo corrido\obj\Debug\net8.0\ref\cidigo corrido.dll
